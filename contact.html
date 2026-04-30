@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sweet Treats Bakery</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<h2>Contact Us</h2>
+
+<h3>Get in Touch</h3>
+<p>We'd love to hear from you! Whether you have questions, special requests, or just want to say hello, feel free to reach out using any of the methods below.</p>
+
+<h3>Contact Information</h3>
+<p><strong>Phone:</strong> (987) 654-3210</p>
+<p><strong>Email:</strong> bakery@gmail.com</p>
+<p><strong>Address:</strong> 123 Main Street, Your City, State 12345</p>
+
+<h3>Business Hours</h3>
+<ul>
+    <li>Monday - Friday: 7:00 AM - 7:00 PM</li>
+    <li>Saturday: 8:00 AM - 6:00 PM</li>
+    <li>Sunday: 9:00 AM - 5:00 PM</li>
+    <li>Closed on Major Holidays</li>
+</ul>
+
+<h3>Special Orders</h3>
+<p>For custom cakes and special orders, please call us at least 48 hours in advance. We'd be happy to create something special for your occasion!</p>
+
+<h3>Send us a Message</h3>
+<form action="backend/contact.php" method="POST">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+    
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" required></textarea><br><br>
+    
+    <button type="submit">Send Message</button>
+</form>
+
+</body>
+</html>
